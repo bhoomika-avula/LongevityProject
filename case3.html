@@ -1,0 +1,83 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sleep Duration ↔ Energy · Combined Evidence Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head><body><div class="app">
+<aside><div class="logo"><i>S</i>Longevity Analytics</div><div class="sec">Use case</div>
+<nav><a class="on" href="#ov">Overview</a><a href="#rel">How it fits together</a><a href="#corr">All correlations</a><a href="#ev">Evidence</a><a href="#refs">References</a></nav></aside>
+<main><div class="top">Home&nbsp;›&nbsp;Use cases&nbsp;›&nbsp;<b>Sleep duration ↔ Energy</b></div><div class="cont">
+<h1 id="ov">Sleep duration ↔ Energy levels</h1><p class="lead">Combining NHANES, RKI DEGS1 and PubMed · 18,985 participants with measured data</p>
+<div class="grid">
+<div class="card s3"><div class="kh">NHANES (USA)<span class="b nt">Survey</span></div><div class="v">10,896</div><div class="t">adults with sleep hours and daytime tiredness</div><div class="m">Shows: sleep hours ↔ tiredness (Wheaton et al., 2011)</div></div>
+<div class="card s3"><div class="kh">RKI DEGS1 (Germany)<span class="b nt">Survey</span></div><div class="v">7,988</div><div class="t">German adults aged 18–79</div><div class="m">Shows: how many people sleep too little (Schlack et al., 2013)</div></div>
+<div class="card s3"><div class="kh">PubMed studies<span class="b nt">Trials</span></div><div class="v">101</div><div class="t">people in sleep restriction / extension trials</div><div class="m">Shows: more sleep ↔ less fatigue (Mah et al., 2011)</div></div>
+<div class="card s3" style="background:#4F46E5;color:#fff;border-color:#4F46E5"><div class="kh">Combined<span class="b" style="color:#fff;border-color:#C7D2FE">Total</span></div><div class="v">18,985</div><div class="t">participants with measured data</div><div class="m" style="color:#C7D2FE">One chain: sleep hours → sleepiness → energy</div></div>
+
+<div class="card s12" id="rel"><h2>How the three sources fit together</h2><p class="sub">No single dataset measures sleep hours → energy for everyone. Each source answers one link of the chain.</p>
+<div class="chain"><div class="node"><b>Step A</b><div class="n">Sleeping too few hours</div><div class="m">1 in 8 Germans sleep ≤ 5 h — RKI DEGS1</div></div>
+<div class="arr"><span>→</span><span>more daytime tiredness<br>NHANES</span></div>
+<div class="node"><b>Step B</b><div class="n">Sleep debt / daytime sleepiness</div></div>
+<div class="arr"><span>→</span><span>less fatigue when sleep is extended<br>PubMed</span></div>
+<div class="node"><b>Step C</b><div class="n">More energy</div></div></div>
+<div class="plain"><b>In plain words</b><p>About 1 in 3 adults sleeps less than 7 hours, and these people feel more tired during the day. When short sleepers sleep longer, their fatigue goes down and their energy goes up. People who already sleep 7–9 hours should not expect much more energy from extra sleep.</p></div></div>
+
+<div class="card s4"><h2>A · How many people sleep too little?</h2><p class="sub">NHANES, USA 2005–08 · % of adults by usual sleep, n = 10,896</p><div id="nh"></div>
+<div class="foot"><b>More than 1 in 3 US adults sleep under 7 hours.</b><span>37.1% sleep &lt; 7 h; 60.5% sleep 7–9 h (Wheaton et al., 2011).</span></div></div>
+<div class="card s4"><h2>B · Are short sleepers more tired?</h2><p class="sub">NHANES · % who have trouble concentrating because they feel tired</p><div id="cmp"></div>
+<div class="foot"><b>Yes. 29 in 100 short sleepers vs 19 in 100 normal sleepers.</b><span>All six daily-life problems were more common with &lt; 7 h (Wheaton et al., 2011).</span></div></div>
+<div class="card s4"><h2>C · Does losing sleep lower energy?</h2><p class="sub">PubMed meta-analysis of experiments · effect size (Hedges’ g)</p><div id="rct"></div>
+<div class="foot"><b>Yes. Sleep loss causes a large drop in positive mood and vigour.</b><span>g = −0.94 for positive mood vs +0.45 for negative mood (Tomaso et al., 2021).</span></div></div>
+
+<div class="hdr" id="corr">All correlations in the data</div>
+<div class="card s12"><h2>Correlation overview — 15 relationships from the sources</h2><p class="sub">↑ = rises together · ↓ = opposite direction · — = population figure. Filter by source.</p>
+<div class="pill" id="cf"></div><div class="tw"><table id="ct"></table></div>
+<div class="foot"><span>NHANES, NHIS and DEGS1 are surveys → associations only. PubMed trials and meta-analyses → cause and effect.</span></div></div>
+
+<div class="card s4"><h2>DEGS1 · Sleep hours in Germany</h2><p class="sub">% of German adults by usual sleep, 2008–11, n = 7,988</p><div id="c_de"></div>
+<div class="foot"><b>1 in 8 German adults sleep 5 hours or less.</b><span>Schlack et al. (2013)</span></div></div>
+<div class="card s4"><h2>NHIS · Short sleep ↔ feeling rested</h2><p class="sub">% of US adults, 2024</p><div id="c_nhis"></div>
+<div class="foot"><b>Almost half of adults do not wake up well-rested.</b><span>Ng, Black and Adjaye-Gbewonyo (2026)</span></div></div>
+<div class="card s4"><h2>NHANES · Sleep hours ↔ mortality</h2><p class="sub">Hazard ratio vs 7–8 h (1.00), n = 24,141</p><div id="c_hr"></div>
+<div class="foot"><b>Both too little and too much sleep carry risk.</b><span>Gu et al. (2024)</span></div></div>
+
+<div class="card s6"><h2>PubMed · Sleep extension trials</h2><p class="sub">What changed when people slept longer</p><div class="tw"><table style="margin-top:6px">
+<tr><th>Who / how</th><th>Effect</th><th>Meaning</th><th>Source</th></tr>
+<tr><td>Healthy adults, ~7 → 9 h</td><td>P &lt; 0.01</td><td><span class="b up">Less fatigue, more vigour</span></td><td>Kamdar et al. (2004)</td></tr>
+<tr><td>Athletes, +111 min/night</td><td>P &lt; 0.001</td><td><span class="b up">Less fatigue, more vigour</span></td><td>Mah et al. (2011)</td></tr>
+<tr><td>Athletes, sleepiness (ESS)</td><td>P &lt; 0.01</td><td><span class="b up">Less sleepy</span></td><td>Mah et al. (2011)</td></tr>
+<tr><td>Normal sleepers, 10 h in bed</td><td>p = 0.03</td><td><span class="b nt">Small fatigue drop</span></td><td>Mantua et al. (2019)</td></tr></table></div></div>
+<div class="card s6"><h2>PubMed · Sleep loss ↔ energy, and safety</h2><p class="sub">Harm signals from short and long sleep</p><div class="tw"><table style="margin-top:6px">
+<tr><th>Relationship</th><th>Result</th><th>Source</th></tr>
+<tr><td>6 h for 14 days ↔ alertness</td><td><span class="b dn">≈ up to 2 nights awake</span></td><td>Van Dongen et al. (2003)</td></tr>
+<tr><td>Sleep loss ↔ positive affect</td><td><span class="b dn">SMD −0.27 to −1.14</span></td><td>Palmer et al. (2024)</td></tr>
+<tr><td>&lt; 7 h ↔ mortality</td><td><span class="b dn">HR 1.17</span></td><td>Gu et al. (2024)</td></tr>
+<tr><td>≥ 9 h ↔ mortality</td><td><span class="b dn">HR 1.29</span></td><td>Gu et al. (2024)</td></tr></table></div></div>
+
+<div class="card s12"><h2>Who benefits?</h2><p class="sub">The effect depends on how long you sleep now</p><div class="tw"><table style="margin-top:8px">
+<tr><th>Starting sleep duration</th><th>Expected energy benefit</th><th>Evidence</th></tr>
+<tr><td>Short (&lt; 7 h)</td><td><span class="b up">Yes — most likely</span></td><td>Kamdar et al. (2004); Mah et al. (2011); Tomaso et al. (2021)</td></tr>
+<tr><td>Normal (7–9 h)</td><td><span class="b nt">Small at most</span></td><td>Mantua et al. (2019)</td></tr>
+<tr><td>Long (≥ 9 h)</td><td><span class="b dn">No extra benefit</span></td><td>Gu et al. (2024)</td></tr>
+<tr><td>Feels fine on 6 h</td><td><span class="b am">Risk — impairment not noticed</span></td><td>Van Dongen et al. (2003)</td></tr></table></div></div>
+
+<div class="card s8" id="ev"><h2>Evidence from PubMed</h2><div class="pill" id="flt"></div><div class="tw"><table id="tb"></table></div></div>
+<div class="card s4"><h2>Conclusion</h2><p class="sub">GRADE-inspired rating (Guyatt et al., 2008)</p><div style="margin-top:12px">
+<div class="rate"><div class="ri" style="background:#10B981"></div><div><small>Losing sleep lowers energy and positive mood — 154 experiments (Palmer et al., 2024)</small><b style="color:#047857">High</b></div></div>
+<div class="rate"><div class="ri" style="background:#6366F1"></div><div><small>Short sleepers who sleep longer feel less fatigued (Kamdar et al., 2004; Mah et al., 2011)</small><b style="color:#4F46E5">Moderate</b></div></div>
+<div class="rate"><div class="ri" style="background:#EF4444"></div><div><small>Little extra energy for people already sleeping 7–9 h (Mantua et al., 2019)</small><b style="color:#B91C1C">Low / none</b></div></div>
+<div class="rate"><div class="ri" style="background:#F59E0B"></div><div><small>≥ 9 h linked to higher mortality, HR 1.29 (Gu et al., 2024)</small><b style="color:#B45309">Caution</b></div></div>
+<div class="plain" style="margin-top:4px"><p style="margin:0;font-weight:700">Track sleep first, aim for 7–9 hours, let the data decide.</p></div></div></div>
+
+<div class="card s12" id="refs"><h2>References</h2><ol>
+<li>Gu, J., Wu, H., Diao, W., Ji, Y., Li, J. and Huo, J. (2024) 'Association of sleep duration with risk of all-cause and cause-specific mortality among American adults: a population-based cohort study', <i>Nature and Science of Sleep</i>, 16, pp. 949–962.</li>
+<li>Guyatt, G.H. et al. (2008) 'GRADE: an emerging consensus on rating quality of evidence and strength of recommendations', <i>BMJ</i>, 336(7650), pp. 924–926.</li>
+<li>Kamdar, B.B., Kaplan, K.A., Kezirian, E.J. and Dement, W.C. (2004) 'The impact of extended sleep on daytime alertness, vigilance, and mood', <i>Sleep Medicine</i>, 5(5), pp. 441–448.</li>
+<li>Mah, C.D., Mah, K.E., Kezirian, E.J. and Dement, W.C. (2011) 'The effects of sleep extension on the athletic performance of collegiate basketball players', <i>Sleep</i>, 34(7), pp. 943–950.</li>
+<li>Mantua, J. et al. (2019) 'Sleep extension reduces fatigue in healthy, normally-sleeping young adults', <i>Sleep Science</i>, 12(1), pp. 21–27.</li>
+<li>Ng, A.E., Black, L.I. and Adjaye-Gbewonyo, D. (2026) <i>Short sleep duration and sleep difficulties among adults: United States, 2024</i>. NCHS Data Brief No. 559. Hyattsville, MD: National Center for Health Statistics.</li>
+<li>Palmer, C.A. et al. (2024) 'Sleep loss and emotion: a systematic review and meta-analysis of over 50 years of experimental research', <i>Psychological Bulletin</i>, 150(4), pp. 440–463.</li>
+<li>Schlack, R., Hapke, U., Maske, U., Busch, M.A. and Cohrs, S. (2013) 'Frequency and distribution of sleep problems and insomnia in the adult population in Germany (DEGS1)', <i>Bundesgesundheitsblatt</i>, 56(5–6), pp. 740–748.</li>
+<li>Tomaso, C.C., Johnson, A.B. and Nelson, T.D. (2021) 'The effect of sleep deprivation and restriction on mood, emotion, and emotion regulation: three meta-analyses in one', <i>Sleep</i>, 44(6), zsaa289.</li>
+<li>Van Dongen, H.P.A., Maislin, G., Mullington, J.M. and Dinges, D.F. (2003) 'The cumulative cost of additional wakefulness', <i>Sleep</i>, 26(2), pp. 117–126.</li>
+<li>Wheaton, A.G., Liu, Y., Perry, G.S. and Croft, J.B. (2011) 'Effect of short sleep duration on daily activities — United States, 2005–2008', <i>MMWR</i>, 60(8), pp. 239–242.</li></ol></div>
+</div></div></main></div>
+<script src="app.js"></script></body></html>
