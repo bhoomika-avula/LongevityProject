@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Protein Intake ↔ Muscle Recovery · Combined Evidence Dashboard</title>
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#14213d;--mut:#5b6475;--line:#ddd8cc;--acc:#1f7a8c;--h:#2e9e6b;--m:#2f7fc1;--l:#d9902f;--c:#d1534b}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1b2d;--card:#1b2b45;--ink:#f4f1ea;--mut:#a9b3c4;--line:#33466a;--acc:#5cc0d4;--h:#58c98e;--m:#6fb4ea;--l:#e8a33d;--c:#ee7b73}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+nav{position:sticky;top:0;background:var(--card);border-bottom:1px solid var(--line);padding:10px 16px;display:flex;gap:16px;flex-wrap:wrap;align-items:center;z-index:5}
+nav b{margin-right:auto}nav a{color:var(--acc);text-decoration:none;font-size:.9rem}
+main{max-width:1100px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.9rem;margin:.2em 0}h2{font-size:1.25rem;margin:0 0 10px}
+.sub{color:var(--mut);margin:0 0 20px}.note{color:var(--mut);font-size:.88rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:18px}
+.src{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.src small{color:var(--mut)}.src .n{font-size:2.2rem;font-weight:700;display:block;line-height:1.1;margin:6px 0}
+.src.tot{border-color:var(--acc)}
+.chain{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.step{border-left:4px solid var(--acc);padding:4px 12px}
+.step b{display:block;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--acc)}
+.plain{margin-top:14px;padding:12px 14px;background:var(--bg);border-radius:10px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 14px;border-radius:999px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:720px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top;font-size:.92rem}th{color:var(--mut);font-weight:600}
+.chip{display:inline-block;padding:2px 10px;border-radius:999px;color:#fff;font-weight:600;font-size:.8rem;white-space:nowrap}
+.High{background:var(--h)}.Moderate{background:var(--m)}.Low{background:var(--l)}.Caution{background:var(--c)}
+@media(prefers-color-scheme:dark){.chip{color:#0f1b2d}}
+svg text{fill:var(--ink);font-size:12px}svg .mut{fill:var(--mut)}
+.take{font-weight:600;margin-top:12px}
+.refs li{margin-bottom:8px;font-size:.9rem}
+</style>
+</head>
+<body>
+<nav><b>Longevity Analytics</b><a href="#ov">Overview</a><a href="#rel">How it fits</a><a href="#corr">All correlations</a><a href="#who">Who benefits</a><a href="#concl">Conclusion</a><a href="#refs">References</a></nav>
+<main>
+
+<section id="ov">
+<h1>Protein intake ↔ muscle recovery</h1>
+<p class="sub">Combining three evidence reviews · up to 2,626 participants with measured data · associations, not medical advice</p>
+<div class="grid">
+<div class="src"><small>Morton et al. · Meta-analysis of trials</small><span class="n">1,863</span>people in 49 randomised trials of ≥6 weeks resistance training<p class="note">Shows: protein ↔ strength and lean mass (Morton et al., 2018)</p></div>
+<div class="src"><small>Pearson et al. · Meta-analysis</small><span class="n">763</span>people (94% young men) in 29 studies of recovery after a hard session<p class="note">Shows: protein ↔ strength loss, CK, soreness (Pearson et al., 2023)</p></div>
+<div class="src"><small>Pasiakos et al. · Systematic review</small><span class="n">27</span>articles on protein supplements, damage and soreness<p class="note">Shows: protein ↔ recovery of function (Pasiakos et al., 2014)</p></div>
+<div class="src tot"><small>Combined</small><span class="n">2,626</span>participants with measured data<p class="note">The two meta-analyses may share some studies. Dose guidance: Jäger et al. (2017).</p></div>
+</div>
+</section>
+
+<section id="rel" class="card">
+<h2>How the sources fit together</h2>
+<p class="note">No single source measures the whole chain. Each answers one link.</p>
+<div class="chain">
+<div class="step"><b>Step A · Factor</b>Protein ≈1.4–2.0 g/kg/day, 20–40 g per dose, spread over the day<br><small>Jäger et al. (2017)</small></div>
+<div class="step"><b>Step B · Measurable change</b>Slightly more strength (+2.49 kg 1RM) and lean mass (+0.30 kg) over weeks; possibly less strength loss after a hard session<br><small>Morton et al. (2018); Pearson et al. (2023)</small></div>
+<div class="step"><b>Step C · Outcome</b>Soreness does not improve. No study links protein to HRV in healthy people<br><small>Pearson et al. (2023); Park and Yoo (2022)</small></div>
+</div>
+<div class="plain"><b>In plain words:</b> protein helps muscles build and hold on to strength, but it will not make you less sore. Whether it changes recovery signals like HRV is unknown.</div>
+</section>
+
+<section class="card">
+<h2>Effect sizes: strength and CK after resistance exercise</h2>
+<p class="note">Hedges’ g with 95% CI, protein vs control (Pearson et al., 2023). Right of zero favours protein. Orange = interval touches zero. Isokinetic 48 h and 72 h are no longer significant when one influential trial is removed. CK = creatine kinase, a blood marker of muscle damage.</p>
+<div id="forest"></div>
+</section>
+
+<section id="corr" class="card">
+<h2>Correlation overview: <span id="cnt"></span> relationships from the sources</h2>
+<p class="note">Filter by source or by GRADE. ↑ = rises together · ↓ = falls · ↔ = no clear relationship.</p>
+<div class="filters" id="fs" role="group" aria-label="Filter by source"></div>
+<div class="filters" id="fg" role="group" aria-label="Filter by GRADE"></div>
+<div class="tw"><table><thead><tr><th>Factor</th><th>Linked to</th><th>Direction</th><th>Result</th><th>GRADE</th><th>Source</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="note">GRADE-inspired rating (Guyatt et al., 2008), judged from published abstracts and full text, not a formal re-assessment of each trial. “Low/none” includes no evidence of benefit. “Caution” means the evidence does not transfer to healthy users.</p>
+</section>
+
+<section id="who" class="card">
+<h2>Who benefits?</h2>
+<p class="note">The effect depends on the person.</p>
+<div class="tw"><table><thead><tr><th>Group</th><th>Expected benefit</th><th>Evidence</th></tr></thead><tbody>
+<tr><td>Resistance-trained adults</td><td>Most likely: +0.75 kg lean mass (CI 0.09 to 1.40)</td><td>Morton et al. (2018)</td></tr>
+<tr><td>Older adults</td><td>Smaller: benefit falls with age</td><td>Morton et al. (2018)</td></tr>
+<tr><td>Women</td><td>Unknown: recovery studies were 94% men</td><td>Pearson et al. (2023)</td></tr>
+<tr><td>Already above ~1.6 g/kg/day</td><td>No clear extra gain</td><td>Morton et al. (2018)</td></tr>
+<tr><td>Patients (e.g. after stroke)</td><td>HRV link seen, but not transferable</td><td>Park and Yoo (2022)</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="concl" class="card">
+<h2>Conclusion</h2>
+<p class="note">GRADE-inspired rating (Guyatt et al., 2008)</p>
+<table><tbody>
+<tr><td><span class="chip Moderate">Moderate</span></td><td>Protein plus resistance training builds a little more strength and lean mass (Morton et al., 2018)</td></tr>
+<tr><td><span class="chip Low">Low</span></td><td>Protein around a hard session may limit strength loss, but results depend on a few trials in young men (Pearson et al., 2023)</td></tr>
+<tr><td><span class="chip Low">Low/none</span></td><td>No clear benefit for muscle soreness (Pearson et al., 2023; Pasiakos et al., 2014)</td></tr>
+<tr><td><span class="chip Caution">Caution</span></td><td>HRV evidence is from patients only (Park and Yoo, 2022)</td></tr>
+</tbody></table>
+<p class="take">Eat enough protein, test the effect on your own data, and let the data decide.</p>
+</section>
+
+<section id="refs" class="card refs"><h2>References (Harvard)</h2><ol id="refl"></ol></section>
+</main>
+
+<script>
+const REFS={
+guyatt:"Guyatt, G.H. et al. (2008) ‘GRADE: an emerging consensus on rating quality of evidence and strength of recommendations’, BMJ, 336(7650), pp. 924–926.",
+jager:"Jäger, R. et al. (2017) ‘International Society of Sports Nutrition Position Stand: protein and exercise’, Journal of the International Society of Sports Nutrition, 14, article 20. doi:10.1186/s12970-017-0177-8.",
+morton:"Morton, R.W. et al. (2018) ‘A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults’, British Journal of Sports Medicine, 52(6), pp. 376–384. doi:10.1136/bjsports-2017-097608.",
+park:"Park, E.J. and Yoo, S.D. (2022) ‘Nutritional biomarkers and heart rate variability in patients with subacute stroke’, Nutrients, 14(24), 5320. doi:10.3390/nu14245320.",
+pasiakos:"Pasiakos, S.M., Lieberman, H.R. and McLellan, T.M. (2014) ‘Effects of protein supplements on muscle damage, soreness and recovery of muscle function and physical performance: a systematic review’, Sports Medicine, 44(5), pp. 655–670. doi:10.1007/s40279-013-0137-7.",
+pearson:"Pearson, A.G., Hind, K. and Macnaughton, L.S. (2023) ‘The impact of dietary protein supplementation on recovery from resistance exercise-induced muscle damage: a systematic review with meta-analysis’, European Journal of Clinical Nutrition, 77(8), pp. 767–783. doi:10.1038/s41430-022-01250-y."};
+const CITE={jager:"Jäger et al. (2017)",morton:"Morton et al. (2018)",park:"Park and Yoo (2022)",pasiakos:"Pasiakos et al. (2014)",pearson:"Pearson et al. (2023)"};
+const D=[
+["Protein supplementation during resistance training (≥6 wk)","1RM strength","↑","+2.49 kg (95% CI 0.64 to 4.33)","Moderate",["morton"]],
+["Protein supplementation during resistance training","Fat-free mass","↑","+0.30 kg (0.09 to 0.52); +0.75 kg in trained people, smaller with age","Moderate",["morton"]],
+["Protein supplementation during resistance training","Muscle fibre cross-sectional area","↑","+310 µm² (51 to 570); wide interval","Low",["morton"]],
+["Total daily protein above ~1.6 g/kg","Fat-free mass gains","↔","No further gain above ~1.62 g/kg/day; breakpoint imprecise","Low",["morton"]],
+["Peri-exercise protein","Isokinetic strength, 24–72 h","↑","g = 0.64 (0.12 to 1.16) at 24 h; 0.45 at 48 h; 0.57 at 72 h. At 48 h and 72 h not significant when one trial is removed","Low",["pearson"]],
+["Peri-exercise protein","Isometric strength, 96 h","↑","g = 0.56 (0.23 to 0.89); earlier time points small and not significant","Low",["pearson"]],
+["Peri-exercise protein","Creatine kinase (damage marker)","↓","g = 0.84 (−0.00 to 1.67) at 48 h; 1.34 (0.29 to 2.38) at 72 h, not significant without one trial","Low",["pearson"]],
+["Peri-exercise protein","Muscle soreness","↔","No overall effect versus control (g 0.00 to 0.20)","Low",["pearson","pasiakos"]],
+["Protein after a single bout","Recovery of function vs soreness and markers","↔","No apparent relationship; benefits more evident after daily training sessions","Low",["pasiakos"]],
+["Daily intake 1.4–2.0 g/kg; 0.25 g/kg or 20–40 g per dose every 3–4 h","Muscle protein balance and lean mass","↑","Consensus recommendation for exercising adults","Moderate",["jager"]],
+["Nutritional biomarkers (incl. protein-related)","Heart rate variability","Assoc.","Significant association in subacute stroke patients only","Caution",["park"]]];
+const $=s=>document.querySelector(s);let ss="all",sg="All";
+const chip=g=>`<span class="chip ${g}">${g==="Low"?"Low/none":g}</span>`;
+function rows(){
+ $("#rows").innerHTML=D.filter(r=>(ss==="all"||r[5].includes(ss))&&(sg==="All"||r[4]===sg)).map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td>${chip(r[4])}</td><td>${r[5].map(k=>CITE[k]).join("; ")}</td></tr>`).join("");
+ document.querySelectorAll("#fs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===ss));
+ document.querySelectorAll("#fg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.g===sg));
+}
+$("#cnt").textContent=D.length;
+$("#fs").innerHTML=[["all","All sources"],...Object.keys(CITE).map(k=>[k,CITE[k].split(" (")[0]])].map(a=>`<button data-k="${a[0]}">${a[1]}</button>`).join("");
+$("#fg").innerHTML=["All","Moderate","Low","Caution"].map(g=>`<button data-g="${g}">${g==="Low"?"Low/none":g}</button>`).join("");
+$("#fs").onclick=e=>{if(e.target.dataset.k){ss=e.target.dataset.k;rows()}};
+$("#fg").onclick=e=>{if(e.target.dataset.g){sg=e.target.dataset.g;rows()}};
+$("#refl").innerHTML=Object.keys(REFS).map(k=>`<li>${REFS[k]}</li>`).join("");
+rows();
+const F=[["Isokinetic strength 24 h",.639,.116,1.162],["Isokinetic strength 48 h",.447,.104,.790],["Isokinetic strength 72 h",.569,.136,1.002],["Isometric strength 96 h",.563,.232,.894],["CK 48 h",.836,-.001,1.673],["CK 72 h",1.335,.294,2.376]];
+const W=900,L=190,R=30,T=20,H=T+F.length*38+40,x=v=>L+(v+.5)/3*(W-L-R);
+let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Forest plot of effect sizes for protein versus control">`;
+for(let v=-.5;v<=2.5;v+=.5)s+=`<line x1="${x(v)}" x2="${x(v)}" y1="${T}" y2="${H-30}" stroke="var(--line)"/><text class="mut" x="${x(v)}" y="${H-12}" text-anchor="middle">${v}</text>`;
+s+=`<line x1="${x(0)}" x2="${x(0)}" y1="${T}" y2="${H-30}" stroke="var(--ink)" stroke-width="1.5"/>`;
+F.forEach((f,i)=>{const y=T+19+i*38,c=f[2]<=0?"var(--l)":"var(--m)";s+=`<text x="${L-10}" y="${y+4}" text-anchor="end">${f[0]}</text><line x1="${x(f[2])}" x2="${x(f[3])}" y1="${y}" y2="${y}" stroke="${c}" stroke-width="3"/><circle cx="${x(f[1])}" cy="${y}" r="6" fill="${c}"/><text class="mut" x="${x(f[3])+8}" y="${y+4}">${f[1].toFixed(2)}</text>`});
+$("#forest").innerHTML=s+"</svg>";
+</script>
+</body>
+</html>
